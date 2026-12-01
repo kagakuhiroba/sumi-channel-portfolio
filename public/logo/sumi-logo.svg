@@ -1,17 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
-  <g fill="none" stroke="#1F4D2E" stroke-width="44" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2.2">
-    <!-- outer frame -->
-    <rect x="100" y="100" width="800" height="800"/>
-    <!-- left glyph -->
-    <polyline points="215,100 215,240 435,240 435,625"/>
-    <line x1="100" y1="370" x2="435" y2="370"/>
-    <line x1="235" y1="370" x2="235" y2="900"/>
-    <line x1="235" y1="500" x2="435" y2="500"/>
-    <line x1="100" y1="625" x2="435" y2="625"/>
-    <line x1="235" y1="765" x2="435" y2="765"/>
-    <!-- right glyph -->
-    <path d="M530,100 V633 L660,766 L790,633 L530,500 H790 V367 L530,234 H790 V100"/>
-    <line x1="530" y1="367" x2="790" y2="367"/>
-    <line x1="660" y1="766" x2="660" y2="900"/>
-  </g>
+<rect x="40" y="40" width="920" height="920" rx="28" fill="#1F4D2E"/>
+<rect x="100" y="100" width="800" height="800" fill="none" stroke="#fff" stroke-width="44"/>
+<g fill="none" stroke="#fff" stroke-width="44" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2.2">
+<polyline points="215,100 215,240 435,240 435,625"/>
+<line x1="100" y1="370" x2="435" y2="370"/>
+<line x1="235" y1="370" x2="235" y2="900"/>
+<line x1="235" y1="500" x2="435" y2="500"/>
+<line x1="100" y1="625" x2="435" y2="625"/>
+<line x1="235" y1="765" x2="435" y2="765"/>
+<path d="M530,100 V633 L660,766 L790,633 L530,500 H790 V367 L530,234 H790 V100"/>
+<line x1="530" y1="367" x2="790" y2="367"/>
+<line x1="660" y1="766" x2="660" y2="900"/>
+</g>
 </svg>
